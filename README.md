@@ -1,0 +1,29 @@
+# SQL Interview Questions from Instagram | Data with Deepankar
+
+Real SQL interview questions asked at companies, solved in **SQL Server (T-SQL)**, one set per reel.
+
+Every folder has:
+- a **PDF guide**: the question, the logic, the simple and the better solution, interview traps, follow-up questions and a revision box
+- a **.sql script** you can run in SSMS, with the expected result written under every query
+
+Folders are named `YYYY-MM-DD_Company_Role`, so the newest set is always at the bottom of the list below.
+
+## Question sets
+
+| Date | Company | Role | Questions | Topics | Folder |
+|---|---|---|---|---|---|
+| 25 Nov 2026 | Accenture | Data Analyst (0 to 2 years) | 4 | GROUP BY, correlated subquery, DENSE_RANK, NOT EXISTS | [Open](2026-11-25_Accenture_Data-Analyst/) |
+
+## How to use this repo
+
+1. Watch the reel on Instagram and try the question yourself first.
+2. Open the folder for that date and run the `.sql` script in SQL Server Management Studio.
+3. Check your answer against the expected output, then read the PDF for the better way and the traps.
+
+Star the repo to get the next set as soon as it is added.
+
+---
+
+**Data with Deepankar** &nbsp;|&nbsp; Instagram [@datawithdeepankar](https://www.instagram.com/datawithdeepankar/) &nbsp;|&nbsp; YouTube: Deepankar Pathak
+
+For career guidance, mock interviews or resume help, comment under any reel or DM on Instagram.
