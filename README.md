@@ -14,6 +14,7 @@ Folders are named `YYYY-MM-DD_Company_Role`, so the newest set is always at the 
 |---|---|---|---|---|---|
 | 25 Nov 2026 | Accenture | Data Analyst (0 to 2 years) | 4 | GROUP BY, correlated subquery, DENSE_RANK, NOT EXISTS | [Open](2026-11-25_Accenture_Data-Analyst/) |
 | 27 Nov 2026 | Not disclosed | Senior Data Analyst | 4 | DENSE_RANK, self join, LEFT JOIN, gaps and islands | [Open](2026-11-27_Senior-Data-Analyst/) |
+| 28 Nov 2026 | Fintech | 30 LPA round | 2 | LAG time window, self join, gaps and islands | [Open](2026-11-28_Fintech_30-LPA-Round/) |
 
 ## How to use this repo
 
