@@ -4,6 +4,10 @@
    Run top to bottom in SQL Server Management Studio (SQL Server 2016+).
    The tables live in their own schema, room, so they never clash
    with tables you already have. Always write room.orders, not orders.
+
+   Want the full SQL Server Interview Kit (130 questions, 6 PDF books,
+   practice database and answer checker)? Message Deepankar Sir:
+   https://wa.me/919079622142?text=Hi%20Deepankar%20Sir%2C%20I%20saw%20your%20SQL%20questions%20on%20GitHub%20and%20want%20the%20full%20SQL%20Server%20Interview%20Kit%20%28130%20questions%29.
    ===================================================================== */
 
 IF SCHEMA_ID('room') IS NULL EXEC('CREATE SCHEMA room');
@@ -157,3 +161,13 @@ ORDER BY units DESC;
 -- Round 6: indexes that help on a big orders table
 -- CREATE INDEX IX_orders_order_date ON room.orders(order_date);
 -- CREATE INDEX IX_order_items_order ON room.order_items(order_id) INCLUDE (product_id, quantity);
+
+
+/* =====================================================================
+   Liked this question? It's 1 of 130 in the full SQL Server Interview Kit:
+   6 PDF books, the SQL Interview Room with 240 interviewer follow-ups,
+   a practice database and an answer checker for SSMS.
+   Get the full kit or book a 1:1 mock interview with Deepankar Sir:
+   https://wa.me/919079622142
+   Instagram @datawithdeepankar | YouTube: Deepankar Pathak
+   ===================================================================== */

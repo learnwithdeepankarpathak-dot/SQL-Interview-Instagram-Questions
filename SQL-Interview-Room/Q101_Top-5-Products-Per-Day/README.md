@@ -35,12 +35,17 @@ Answer all 8 out loud before you open page 2 of the PDF.
 3. Write your own query first, then compare it with the expected result in the script.
 4. Read the PDF for the follow-ups, the trap and the 30-second answer.
 
-## Want all 30 Interview Room questions?
+<div align="center">
 
-Q101 is one of 30 questions in **Book 6 · SQL Interview Room**, part of the full SQL Server Interview Kit (130 questions, practice database and answer checker).
+### Want the full SQL Server Interview Kit?
 
-**[Get the full SQL kit on WhatsApp](https://wa.me/919079622142?text=Hi%20Deepankar%20Sir%2C%20I%20saw%20Q101%20on%20GitHub%20and%20want%20the%20full%20SQL%20kit.)**
+<a href="https://wa.me/919079622142?text=Hi%20Deepankar%20Sir%2C%20I%20saw%20your%20SQL%20questions%20on%20GitHub%20and%20want%20the%20full%20SQL%20Server%20Interview%20Kit%20%28130%20questions%29."><img src="../../assets/full-kit-banner.png" alt="Get the full SQL Server Interview Kit with 130 questions on WhatsApp" width="760"></a>
 
+**[Get the full kit on WhatsApp](https://wa.me/919079622142?text=Hi%20Deepankar%20Sir%2C%20I%20saw%20your%20SQL%20questions%20on%20GitHub%20and%20want%20the%20full%20SQL%20Server%20Interview%20Kit%20%28130%20questions%29.)**
+
+</div>
+
+---
 
 <div align="center">
 

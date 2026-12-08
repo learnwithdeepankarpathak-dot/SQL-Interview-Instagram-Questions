@@ -10,6 +10,18 @@ Folders are named `YYYY-MM-DD_Company_Role`, so the newest set is always at the 
 
 <div align="center">
 
+### Want the full SQL Server Interview Kit?
+
+<a href="https://wa.me/919079622142?text=Hi%20Deepankar%20Sir%2C%20I%20saw%20your%20SQL%20questions%20on%20GitHub%20and%20want%20the%20full%20SQL%20Server%20Interview%20Kit%20%28130%20questions%29."><img src="assets/full-kit-banner.png" alt="Get the full SQL Server Interview Kit with 130 questions on WhatsApp" width="760"></a>
+
+**[Get the full kit on WhatsApp](https://wa.me/919079622142?text=Hi%20Deepankar%20Sir%2C%20I%20saw%20your%20SQL%20questions%20on%20GitHub%20and%20want%20the%20full%20SQL%20Server%20Interview%20Kit%20%28130%20questions%29.)**
+
+</div>
+
+---
+
+<div align="center">
+
 ### Book a 1:1 mock interview
 
 <a href="https://wa.me/919079622142?text=Hi%20Deepankar%20Sir%2C%20I%20saw%20your%20SQL%20interview%20questions%20on%20GitHub%20and%20want%20to%20book%20a%20mock%20interview."><img src="assets/mock-interview-banner.png" alt="Book a mock interview with Deepankar Sir on WhatsApp" width="760"></a>
