@@ -16,6 +16,16 @@ Folders are named `YYYY-MM-DD_Company_Role`, so the newest set is always at the 
 | 27 Nov 2026 | Not disclosed | Senior Data Analyst | 4 | DENSE_RANK, self join, LEFT JOIN, gaps and islands | [Open](2026-11-27_Senior-Data-Analyst/) |
 | 28 Nov 2026 | Fintech | 30 LPA round | 2 | LAG time window, self join, gaps and islands | [Open](2026-11-28_Fintech_30-LPA-Round/) |
 
+## SQL Interview Room
+
+Interview-style drills where the interviewer keeps asking "why?" after your query: 8 follow-ups per question, with strong answers.
+
+| # | Question | Folder |
+|---|---|---|
+| Q101 | Top 5 selling products for each day | [Open](SQL-Interview-Room/Q101_Top-5-Products-Per-Day/) |
+
+All Interview Room questions: [SQL-Interview-Room](SQL-Interview-Room/)
+
 ## How to use this repo
 
 1. Watch the reel on Instagram and try the question yourself first.

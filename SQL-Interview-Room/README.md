@@ -1,0 +1,25 @@
+# SQL Interview Room | Data with Deepankar
+
+Real SQL Server interview questions, drilled the way real rounds go. You write the query, then the interviewer keeps asking: why this join, what about ties, what if the table has 50 million rows.
+
+Each question folder has:
+- a **4-page PDF**: the question, 8 interviewer follow-ups with strong answers, the query with its run order, the common wrong answer and a score box
+- a **.sql script** you can run in SSMS: it creates the practice tables in the `room` schema and shows the expected result under every query
+
+## Questions
+
+| # | Question | Level | Concepts | Folder |
+|---|---|---|---|---|
+| Q101 | Top 5 selling products for each day | Hard | INNER JOIN, GROUP BY, RANK vs DENSE_RANK, CROSS APPLY, indexing | [Open](Q101_Top-5-Products-Per-Day/) |
+
+New questions are added here as each reel goes live. Star the repo to get them first.
+
+## Want all 30 questions now?
+
+They are in **Book 6 · SQL Interview Room**, part of the full SQL Server Interview Kit.
+
+**[Get the full SQL kit on WhatsApp](https://wa.me/919079622142?text=Hi%20Deepankar%20Sir%2C%20I%20saw%20the%20SQL%20Interview%20Room%20on%20GitHub%20and%20want%20the%20full%20SQL%20kit.)**
+
+---
+
+**Data with Deepankar** &nbsp;|&nbsp; Instagram [@datawithdeepankar](https://www.instagram.com/datawithdeepankar/) &nbsp;|&nbsp; YouTube: Deepankar Pathak

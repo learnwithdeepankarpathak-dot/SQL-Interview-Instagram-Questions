@@ -1,0 +1,46 @@
+# Q101 · Top 5 selling products for each day
+
+**SQL Interview Room** &nbsp;|&nbsp; **Database:** SQL Server (T-SQL) &nbsp;|&nbsp; **Level:** Hard &nbsp;|&nbsp; **Time:** ~15 min
+
+> "We have orders, order items and products. Write a query to find the top 5 selling products for each day of March 2026."
+
+Asked in a data analyst interview. A similar pattern has been publicly reported at Amazon (DataLemur). Independent guide, not affiliated with any company named.
+
+Writing the query is only the start. Then the interviewer keeps asking: why this join, why RANK and not DENSE_RANK, what if the table has 50 million rows. This folder has all 8 follow-ups with the strong answers.
+
+## Files
+
+| File | What it is |
+|---|---|
+| [Q101_Top_5_Products_Per_Day.pdf](Q101_Top_5_Products_Per_Day.pdf) | 4 pages: the question and table diagram, the 8 follow-ups with strong answers, the query with its run order, the common wrong answer and your score |
+| [Q101_Top_5_Products_Per_Day.sql](Q101_Top_5_Products_Per_Day.sql) | Runnable script: creates the `room` tables with data, the answer with its expected result, the no-window-function version and the common wrong answer |
+
+## The 8 follow-ups
+
+1. Go ahead. Where do you start?
+2. Why do you need to join these tables?
+3. Why INNER JOIN and not LEFT JOIN?
+4. Why group by product_id and not product_name?
+5. Two products tie. Why RANK and not DENSE_RANK?
+6. Orders has 50 million rows. It's slow. What now?
+7. Can you do it without a window function?
+8. Now top 5 per day for each category.
+
+Answer all 8 out loud before you open page 2 of the PDF.
+
+## How to practise
+
+1. Open SQL Server Management Studio (SSMS).
+2. Run the top of the `.sql` script to create the tables in the `room` schema.
+3. Write your own query first, then compare it with the expected result in the script.
+4. Read the PDF for the follow-ups, the trap and the 30-second answer.
+
+## Want all 30 Interview Room questions?
+
+Q101 is one of 30 questions in **Book 6 · SQL Interview Room**, part of the full SQL Server Interview Kit (130 questions, practice database and answer checker).
+
+**[Get the full SQL kit on WhatsApp](https://wa.me/919079622142?text=Hi%20Deepankar%20Sir%2C%20I%20saw%20Q101%20on%20GitHub%20and%20want%20the%20full%20SQL%20kit.)**
+
+---
+
+**Data with Deepankar** &nbsp;|&nbsp; Instagram [@datawithdeepankar](https://www.instagram.com/datawithdeepankar/) &nbsp;|&nbsp; YouTube: Deepankar Pathak
