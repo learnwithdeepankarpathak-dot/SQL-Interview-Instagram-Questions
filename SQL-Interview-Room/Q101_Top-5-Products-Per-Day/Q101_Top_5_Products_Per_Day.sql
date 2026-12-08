@@ -5,9 +5,9 @@
    The tables live in their own schema, room, so they never clash
    with tables you already have. Always write room.orders, not orders.
 
-   Want the full SQL Server Interview Kit (130 questions, 6 PDF books,
-   practice database and answer checker)? Message Deepankar Sir:
-   https://wa.me/919079622142?text=Hi%20Deepankar%20Sir%2C%20I%20saw%20your%20SQL%20questions%20on%20GitHub%20and%20want%20the%20full%20SQL%20Server%20Interview%20Kit%20%28130%20questions%29.
+   Preparing for a data interview? Ask Deepankar Sir about the
+   SQL Server, Power BI and Data Engineering interview kits:
+   https://wa.me/919079622142?text=Hi%20Deepankar%20Sir%2C%20I%20saw%20your%20GitHub%20page%20and%20want%20details%20of%20the%20interview%20kits%20%28SQL%2C%20Power%20BI%2C%20Data%20Engineering%29.
    ===================================================================== */
 
 IF SCHEMA_ID('room') IS NULL EXEC('CREATE SCHEMA room');
@@ -164,10 +164,12 @@ ORDER BY units DESC;
 
 
 /* =====================================================================
-   Liked this question? It's 1 of 130 in the full SQL Server Interview Kit:
-   6 PDF books, the SQL Interview Room with 240 interviewer follow-ups,
-   a practice database and an answer checker for SSMS.
-   Get the full kit or book a 1:1 mock interview with Deepankar Sir:
+   Liked this question? There are 3 interview kits from Data with Deepankar:
+   - SQL Server: 130 questions in 6 books, the SQL Interview Room,
+     a practice database and an answer checker for SSMS
+   - Power BI: 135 questions, 25 industry scenarios, 8 mock interviews
+   - Data Engineering: 90+ questions with real-world use cases
+   Ask about any kit or book a 1:1 mock interview with Deepankar Sir:
    https://wa.me/919079622142
    Instagram @datawithdeepankar | YouTube: Deepankar Pathak
    ===================================================================== */

@@ -37,11 +37,11 @@ Answer all 8 out loud before you open page 2 of the PDF.
 
 <div align="center">
 
-### Want the full SQL Server Interview Kit?
+### Interview kits: SQL Server, Power BI and Data Engineering
 
-<a href="https://wa.me/919079622142?text=Hi%20Deepankar%20Sir%2C%20I%20saw%20your%20SQL%20questions%20on%20GitHub%20and%20want%20the%20full%20SQL%20Server%20Interview%20Kit%20%28130%20questions%29."><img src="../../assets/full-kit-banner.png" alt="Get the full SQL Server Interview Kit with 130 questions on WhatsApp" width="760"></a>
+<a href="https://wa.me/919079622142?text=Hi%20Deepankar%20Sir%2C%20I%20saw%20your%20GitHub%20page%20and%20want%20details%20of%20the%20interview%20kits%20%28SQL%2C%20Power%20BI%2C%20Data%20Engineering%29."><img src="../../assets/interview-kits-banner.png" alt="Ask about the SQL Server, Power BI and Data Engineering interview kits on WhatsApp" width="760"></a>
 
-**[Get the full kit on WhatsApp](https://wa.me/919079622142?text=Hi%20Deepankar%20Sir%2C%20I%20saw%20your%20SQL%20questions%20on%20GitHub%20and%20want%20the%20full%20SQL%20Server%20Interview%20Kit%20%28130%20questions%29.)**
+**[Ask about the kits on WhatsApp](https://wa.me/919079622142?text=Hi%20Deepankar%20Sir%2C%20I%20saw%20your%20GitHub%20page%20and%20want%20details%20of%20the%20interview%20kits%20%28SQL%2C%20Power%20BI%2C%20Data%20Engineering%29.)**
 
 </div>
 
