@@ -20,6 +20,19 @@ They are in **Book 6 · SQL Interview Room**, part of the full SQL Server Interv
 
 **[Get the full SQL kit on WhatsApp](https://wa.me/919079622142?text=Hi%20Deepankar%20Sir%2C%20I%20saw%20the%20SQL%20Interview%20Room%20on%20GitHub%20and%20want%20the%20full%20SQL%20kit.)**
 
+
+<div align="center">
+
+### Want a mock interview with Deepankar Sir?
+
+<a href="https://wa.me/919079622142?text=Hi%20Deepankar%20Sir%2C%20I%20saw%20your%20SQL%20interview%20questions%20on%20GitHub%20and%20want%20to%20book%20a%20mock%20interview."><img src="../assets/mock-interview-banner.png" alt="Book a mock interview with Deepankar Sir on WhatsApp" width="720"></a>
+
+**[Message Deepankar Sir on WhatsApp](https://wa.me/919079622142?text=Hi%20Deepankar%20Sir%2C%20I%20saw%20your%20SQL%20interview%20questions%20on%20GitHub%20and%20want%20to%20book%20a%20mock%20interview.)**
+
+SQL, Power BI and data analyst interview rounds · honest feedback on your answers and resume
+
+</div>
+
 ---
 
 **Data with Deepankar** &nbsp;|&nbsp; Instagram [@datawithdeepankar](https://www.instagram.com/datawithdeepankar/) &nbsp;|&nbsp; YouTube: Deepankar Pathak

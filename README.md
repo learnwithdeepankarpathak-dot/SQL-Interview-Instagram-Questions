@@ -8,6 +8,20 @@ Every folder has:
 
 Folders are named `YYYY-MM-DD_Company_Role`, so the newest set is always at the bottom of the list below.
 
+<div align="center">
+
+### Want a mock interview with Deepankar Sir?
+
+<a href="https://wa.me/919079622142?text=Hi%20Deepankar%20Sir%2C%20I%20saw%20your%20SQL%20interview%20questions%20on%20GitHub%20and%20want%20to%20book%20a%20mock%20interview."><img src="assets/mock-interview-banner.png" alt="Book a mock interview with Deepankar Sir on WhatsApp" width="720"></a>
+
+**[Message Deepankar Sir on WhatsApp](https://wa.me/919079622142?text=Hi%20Deepankar%20Sir%2C%20I%20saw%20your%20SQL%20interview%20questions%20on%20GitHub%20and%20want%20to%20book%20a%20mock%20interview.)**
+
+SQL, Power BI and data analyst interview rounds · honest feedback on your answers and resume
+
+</div>
+
+---
+
 ## Question sets
 
 | Date | Company | Role | Questions | Topics | Folder |
